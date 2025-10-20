@@ -1,28 +1,75 @@
 body {
   margin: 0;
-  font-family: Arial, sans-serif;
-  background-color: #f9fafb;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f7fa;
   color: #333;
-  text-align: center;
 }
 
 main {
+  max-width: 800px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+h1, h2, h3 {
+  text-align: center;
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.profile-img {
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto 20px;
+}
+
+.highlight {
+  color: #0070f3;
+}
+
+.subtitle {
+  color: #555;
+  font-size: 1.1rem;
+}
+
+.about, .projects, .contact {
+  margin-bottom: 60px;
+}
+
+.project-list {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  min-height: 100vh;
+  gap: 20px;
 }
 
-button, a {
+.project-card {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.contact-btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 20px;
   background-color: #0070f3;
   color: white;
-  padding: 10px 20px;
-  border-radius: 6px;
   text-decoration: none;
-  transition: 0.2s;
+  border-radius: 6px;
+  transition: 0.3s;
 }
 
-button:hover, a:hover {
+.contact-btn:hover {
   background-color: #0059c9;
+}
+
+footer {
+  text-align: center;
+  padding: 30px 0;
+  color: #777;
+  font-size: 0.9rem;
 }
